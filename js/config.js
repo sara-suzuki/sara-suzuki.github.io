@@ -244,6 +244,17 @@ const CONFIG = {
   ],
   publications: [
     // 2026
+    {
+      id: "turnout-hard-to-estimate-2026",
+      title: "Why is youth voter turnout hard to estimate?",
+      type: "Web Article",
+      year: "2026",
+      publisher: "State of the Student Vote",
+      authors: "Sara Suzuki",
+      description: "Why youth voter turnout is difficult to measure precisely, and why it is hardest to measure for the groups facing the most barriers to voting.",
+      link: "https://stateofthestudentvote.substack.com/p/why-is-youth-voter-turnout-hard-to",
+      downloadFile: ""
+    },
         {
       id: "youth-registration-july-2026",
       title: "There Are More Youth Registered to Vote As Of July 2026 than in the Last Midterm Election",

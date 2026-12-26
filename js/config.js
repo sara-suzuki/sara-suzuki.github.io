@@ -924,6 +924,14 @@ const CONFIG = {
   // ----- PRESS PAGE -----
   press: [
     {
+      id: "whyy-2026-midterms",
+      outlet: "WHYY",
+      title: "Young voters turned out for Democrats in Pennsylvania. Now they're waiting for the results",
+      date: "November 21, 2026",
+      type: "Feature",
+      link: "https://whyy.org/articles/pennsylvania-young-voters-democrats-shift/"
+    },
+    {
       id: "kpbs-2026-midterms",
       outlet: "KPBS",
       title: "Turnout fueled historic midterm shift toward Democrats among young voters",
